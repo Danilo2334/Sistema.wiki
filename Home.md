@@ -1,4 +1,4 @@
-         # | **Requerimientos Funcionales**           | **Descripción**                                                                                                                                                 |
+| **Requerimientos Funcionales**           | **Descripción**                                                                                                                                                 |
 |------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Registro y Autenticación de Usuarios** |
 | RF01: Registro mediante correo electrónico | El sistema debe permitir a los usuarios registrarse utilizando su dirección de correo electrónico y una contraseña.                                              |
@@ -45,4 +45,3 @@
 | **Interfaz y Experiencia de Usuario**    |
 | RF34: Interfaz de usuario intuitiva y adaptable | El sistema debe proporcionar una interfaz de usuario intuitiva y amigable, adaptable a dispositivos móviles y de escritorio.                                     |
 | RF35: Cumplimiento con estándares de accesibilidad | La interfaz debe cumplir con los estándares de accesibilidad de W3C para una mejor usabilidad.                                                                   |
-                                           
