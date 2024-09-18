@@ -45,3 +45,16 @@
 | **Interfaz y Experiencia de Usuario**    |
 | RF34: Interfaz de usuario intuitiva y adaptable | El sistema debe proporcionar una interfaz de usuario intuitiva y amigable, adaptable a dispositivos móviles y de escritorio.                                     |
 | RF35: Cumplimiento con estándares de accesibilidad | La interfaz debe cumplir con los estándares de accesibilidad de W3C para una mejor usabilidad.                                                                   |
+
+| **Requerimiento**            | **Descripción**                                                                                           |
+|------------------------------|-----------------------------------------------------------------------------------------------------------|
+| **RNF01: Uso de HTTPS**       | El sistema debe utilizar HTTPS para todas las comunicaciones entre el cliente y el servidor.              |
+| **RNF02: Almacenamiento seguro de contraseñas con hash** | Las contraseñas de los usuarios deben ser almacenadas utilizando técnicas de hash seguras.            |
+| **RNF03: Protección contra ataques comunes** | El sistema debe implementar medidas de protección contra ataques como inyecciones SQL y ataques de fuerza bruta. |
+| **RNF04: Manejo de usuarios simultáneos** | El sistema debe ser capaz de manejar hasta 10,000 usuarios simultáneos sin degradar el rendimiento. |
+| **RNF05: Tiempo de respuesta en búsqueda** | Las búsquedas deben retornar resultados en menos de 2 segundos para el 90% de las consultas.       |
+| **RNF06: Tiempo de carga de contenido multimedia** | Las publicaciones de contenido multimedia no deben tardar más de 5 segundos en cargarse.           |
+| **RNF07: Disponibilidad del sistema**    | El sistema debe tener una disponibilidad del 99.9% anual.                                           |
+| **RNF08: Accesibilidad desde dispositivos móviles y de escritorio** | La interfaz debe ser accesible desde móviles y de escritorio, cumpliendo con los estándares W3C.       |
+| **RNF09: Compatibilidad con navegadores web** | El sistema debe ser compatible con las versiones actuales de Chrome, Firefox, Safari y Edge.        |
+| **RNF10: Código modular y bien documentado** | El código del sistema debe seguir buenas prácticas, estar bien documentado y ser modular.           |
